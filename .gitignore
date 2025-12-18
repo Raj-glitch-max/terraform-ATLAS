@@ -13,52 +13,52 @@ crash.*.log
 *.tfvars
 *.tfvars.json
 
-# Ignore override files as they are usually used to override resources locally
-override.tf
-override.tf.json
-*_override.tf
-*_override.tf.json
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfplan
+*.plan
 
-# Ignore CLI configuration files
+# Local configuration files
 .terraformrc
 terraform.rc
-
-# Ignore lock files (optional - some teams commit this)
-# .terraform.lock.hcl
-
-# Ignore any local backend config files with credentials
-backend-config.tfvars
+*.tfvars
+*.tfvars.json
 *.auto.tfvars
 
-# Ignore SSH keys
-*.pem
-*.key
+# Documentation (keeping only README.md)
+*.md
+!README.md
+!LICENSE
 
-# Ignore environment files
+# Environment files
 .env
 .env.*
 
-# Ignore IDE files
+# Credentials and secrets
+*credentials*
+*secrets*
+*password*
+*.pem
+*.key
+
+# Editor and IDE files
 .idea/
 .vscode/
 *.swp
 *.swo
 *~
 
-# Ignore OS files
+# OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
-
-# Ignore any files with credentials or secrets
-*credentials*
-*secrets*
-*password*
-
-# Ignore plan files
-*.tfplan
-*.plan
-
-# Ignore any backup files
 *.backup
 *.bak
 
